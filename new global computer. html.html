@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Global Computer Education Center</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+/* Header */
+
+header{
+background:#111;
+color:white;
+padding:12px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo-container{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-container img{
+width:60px;
+height:60px;
+object-fit:contain;
+}
+
+.logo-text h2{
+font-size:24px;
+font-weight:700;
+}
+
+.logo-text span{
+font-size:12px;
+display:block;
+color:#ddd;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff9800;
+}
+
+/* Hero */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1500&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+padding:20px;
+}
+
+.hero img{
+width:140px;
+margin-bottom:20px;
+background:white;
+padding:10px;
+border-radius:50%;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:#ff9800;
+color:white;
+padding:12px 30px;
+text-decoration:none;
+border-radius:6px;
+font-weight:600;
+}
+
+/* Sections */
+
+section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:2rem;
+margin-bottom:40px;
+color:#0d47a1;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+line-height:1.8;
+}
+
+/* Courses */
+
+.course-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.course{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+text-align:center;
+transition:.3s;
+}
+
+.course:hover{
+transform:translateY(-5px);
+}
+
+.course h3{
+color:#0d47a1;
+margin-bottom:10px;
+}
+
+/* Features */
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.feature-box{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+text-align:center;
+}
+
+/* Form */
+
+.form-section{
+background:white;
+padding:40px;
+border-radius:12px;
+max-width:700px;
+margin:auto;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+input,
+textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#0d47a1;
+color:white;
+border:none;
+padding:12px 25px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* Contact */
+
+.contact{
+text-align:center;
+line-height:2;
+}
+
+/* WhatsApp Button */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+z-index:999;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+footer img{
+width:80px;
+margin-bottom:10px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2rem;
+}
+
+nav{
+display:none;
+}
+
+.logo-text span{
+display:none;
+}
+
+.logo-container img{
+width:45px;
+height:45px;
+}
+
+.hero img{
+width:100px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- Header -->
+
+<header>
+
+<div class="logo-container">
+<img src="logo.png" alt="NGCEC Logo">
+
+<div class="logo-text">
+<h2>NGCEC</h2>
+<span>New Global Computer Education Center</span>
+</div>
+
+</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#features">Why Us</a>
+<a href="#admission">Admission</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+
+<img src="C:\Users\Aakash Kashyap\Documents\HTML WEB PAGES\gst web page\logo.png" alt="NGCEC Logo">
+
+<h1>New Global Computer Education Center</h1>
+
+<p>
+Empowering Students With Digital Skills &
+Career-Oriented Training
+</p>
+
+<a href="#admission" class="btn">Apply Now</a>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<p>
+New Global Computer Education Center provides quality computer education
+to students, job seekers and professionals. Our mission is to create
+industry-ready professionals through practical training, certifications
+and career guidance.
+</p>
+
+</div>
+
+</section>
+
+<!-- Courses -->
+
+<section id="courses">
+
+<h2 class="section-title">Our Courses</h2>
+
+<div class="course-grid">
+
+<div class="course">
+<h3>Basic Computer</h3>
+<p>MS Word, Excel, PowerPoint & Internet.</p>
+</div>
+
+<div class="course">
+<h3>Advanced Excel</h3>
+<p>Data Analysis, Dashboards & Reporting.</p>
+</div>
+
+<div class="course">
+<h3>Tally Prime</h3>
+<p>GST, Accounting & Financial Management.</p>
+</div>
+
+<div class="course">
+<h3>Web Development</h3>
+<p>HTML, CSS, JavaScript & Responsive Design.</p>
+</div>
+
+<div class="course">
+<h3>Programming</h3>
+<p>C, C++, Java & Python Programming.</p>
+</div>
+
+<div class="course">
+<h3>Digital Marketing</h3>
+<p>SEO, Social Media & Online Branding.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Features -->
+
+<section id="features">
+
+<h2 class="section-title">Why Choose Us</h2>
+
+<div class="features">
+
+<div class="feature-box">
+<h3>Experienced Faculty</h3>
+<p>Industry-trained instructors.</p>
+</div>
+
+<div class="feature-box">
+<h3>Practical Training</h3>
+<p>Live projects and assignments.</p>
+</div>
+
+<div class="feature-box">
+<h3>Affordable Fees</h3>
+<p>Quality education at affordable fees.</p>
+</div>
+
+<div class="feature-box">
+<h3>Career Support</h3>
+<p>Resume & interview preparation.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Admission -->
+
+<section id="admission">
+
+<h2 class="section-title">Admission Inquiry</h2>
+
+<div class="form-section">
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<input type="email" placeholder="Email Address">
+
+<input type="text" placeholder="Interested Course">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Submit Inquiry</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p><strong>New Global Computer Education Center</strong></p>
+
+<p>📍 Near Rajasthani colony, Prem colony Kundli, Sonipat, Haryana</p>
+
+<p>Himanshu Butlakoti</p>
+
+<p>📞 +91 73572 26573</p>
+
+<p>✉ newglobalcomputereducation.com</p>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<img src="C:\Users\Aakash Kashyap\Documents\HTML WEB PAGES\gst web page\logo.png" alt="NGCEC Logo">
+
+<p>
+© 2026 New Global Computer Education Center.
+All Rights Reserved.
+</p>
+
+</footer>
+
+<!-- WhatsApp -->
+
+<a href="https://wa.me/919560398046" class="whatsapp">
+WhatsApp Us
+</a>
+
+</body>
+</html>
